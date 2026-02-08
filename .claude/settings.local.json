@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:fonts.google.com)",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(open:*)",
+      "WebFetch(domain:images.unsplash.com)"
+    ]
+  }
+}
